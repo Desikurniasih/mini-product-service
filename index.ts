@@ -5,7 +5,7 @@ type Product = {
 };
 
 const products: Product[] = [
-  { id: 1, name: "Keyboard", price: "150000" },
+  { id: 1, name: "Keyboard", price: 150000 },
   { id: 2, name: "Mouse", price: 75000 },
 ];
 
